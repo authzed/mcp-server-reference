@@ -4,6 +4,29 @@ import styles from "./page.module.css";
 export default function Home() {
   return (
     <div className={styles.page}>
+      <div style={{
+        background: '#f8fafc',
+        border: '1px solid #e2e8f0',
+        color: '#334155',
+        padding: '20px',
+        textAlign: 'center',
+        borderRadius: '12px',
+        margin: '20px',
+        boxShadow: '0 1px 3px rgba(0, 0, 0, 0.1)'
+      }}>
+        <h2 style={{ margin: '0 0 8px 0', fontSize: '20px', fontWeight: '600', color: '#1e293b' }}>
+          🔌 MCP Server Reference Implementation
+        </h2>
+        <p style={{ margin: '0', fontSize: '14px', color: '#64748b' }}>
+          This Next.js project includes a fully functional MCP server at <code style={{ 
+            background: '#e2e8f0', 
+            padding: '2px 6px', 
+            borderRadius: '4px', 
+            fontSize: '13px',
+            color: '#475569'
+          }}>/api/[transport]</code>
+        </p>
+      </div>
       <main className={styles.main}>
         <Image
           className={styles.logo}
